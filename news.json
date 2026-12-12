@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T07:39:57+09:00",
+ "updated": "2026-12-13T08:00:39+09:00",
  "source": "연합뉴스 RSS",
  "shards": [
   {
    "file": "news-1.json",
-   "count": 418,
+   "count": 422,
    "newest": "2026-12-13",
    "oldest": "2026-12-11",
    "minId": 1001,
-   "maxId": 1418
+   "maxId": 1422
   }
  ]
 }
