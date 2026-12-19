@@ -1,7 +1,7 @@
 {
-    "updated": "2026-12-19T11:05:36+09:00",
+    "updated": "2026-12-19T11:05:42+09:00",
     "source": "posts.php",
-    "hash": "56495f3e35e96b016e6e0a3885dec7b1b62bc8d7",
+    "hash": "d1804b4273402a757b6a9cafb55552b4d29cab86",
     "items": [
         {
             "id": 165,
@@ -12,21 +12,6 @@
             "body": "아주 옛날 분위기 나네요\n\n- 하이텔\n- 천리안\n- 나우누리\n\n추억이 새록새록 하는군요.\n나이 먹었나봐요 ㅠㅜ",
             "hist": [],
             "photos": []
-        },
-        {
-            "id": 6,
-            "title": "신버전 확인",
-            "writer": "FTP검증",
-            "kind": "자유",
-            "date": "2026-12-19 11:05",
-            "body": "photos 필드 확인",
-            "hist": [],
-            "photos": [
-                {
-                    "name": "p801-1.webp",
-                    "url": "https:\/\/01410.iyagi114.com\/photos\/p801-1.webp"
-                }
-            ]
         },
         {
             "id": 5,
