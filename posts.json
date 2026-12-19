@@ -1,7 +1,7 @@
 {
-    "updated": "2026-12-19T11:10:18+09:00",
+    "updated": "2026-12-19T11:10:58+09:00",
     "source": "posts.php",
-    "hash": "d467f0b75be2356a8bf1b706d674c36d4aaefe38",
+    "hash": "cace0af26377b5f3a2b4bc59f1a6fbf1f63226df",
     "items": [
         {
             "id": 165,
@@ -12,6 +12,21 @@
             "body": "아주 옛날 분위기 나네요\n\n- 하이텔\n- 천리안\n- 나우누리\n\n추억이 새록새록 하는군요.\n나이 먹었나봐요 ㅠㅜ",
             "hist": [],
             "photos": []
+        },
+        {
+            "id": 10,
+            "title": "포토 e2e 사진",
+            "writer": "smoke11",
+            "kind": "자유",
+            "date": "2026-12-19 11:10",
+            "body": "1600×1200 픽스처 — 640 캡 검증",
+            "hist": [],
+            "photos": [
+                {
+                    "name": "p805-1.webp",
+                    "url": "https:\/\/01410.iyagi114.com\/photos\/p805-1.webp"
+                }
+            ]
         },
         {
             "id": 9,
