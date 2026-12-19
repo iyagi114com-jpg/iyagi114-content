@@ -65,3 +65,14 @@
 [2026-12-19 09:00:02] 이슈 1건 수집(1페이지)
 [2026-12-19 09:00:03] sync ok (200)
 [2026-12-19 09:00:05] push 1건
+[2026-12-19 10:00:02] drain r1: 0건 소진, 잔여 0
+[2026-12-19 10:00:02] 이슈 1건 수집(1페이지)
+[2026-12-19 10:00:02] sync ok (200)
+[2026-12-19 10:00:03] push 실패(로컬 커밋만 완료): To https://github.com/gcsdm/heytel-content.git
+ ! [rejected]        HEAD -> main (fetch first)
+error: 레퍼런스를 'https://github.com/gcsdm/heytel-content.git'에 푸시하는데 실패했습니다
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
