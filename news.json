@@ -1,14 +1,8 @@
 {
- "updated": "2026-12-13T09:00:41+09:00",
- "source": "연합뉴스 RSS",
- "shards": [
-  {
-   "file": "news-1.json",
-   "count": 442,
-   "newest": "2026-12-13",
-   "oldest": "2026-12-11",
-   "minId": 1001,
-   "maxId": 1442
-  }
- ]
+    "updated": "2026-12-20T18:34:17+09:00",
+    "source": "posts.php",
+    "board": "news",
+    "hash": "93a522e77a5d4bad50175b68bae2b4d730e8fe6e",
+    "shards": [],
+    "enc": "y+jkp+1fCBo2W79G3stFgonASo1+iVipcyQnVlp9qMT7WKJgcLDdMQFYLKhRTaxdbrzsgjL\/vYmKcdTARA5fJAQbMUfzK4fLmBfcHTHuTMfujCQMxKAuWtf+O6a1xvwdLGJ2VTbIP9JtSvC\/x7vVQXsGfG1bLD+HjYfeDg8W09g9FjH1b1O3lK58Vy++Ac4ZAFce3i3KDNh7ymxAzW5AqZ0Qg+9mOoR9Uo0cOrRziSHru+z4+9Rf0IebXSGFllQIB\/tyN\/RmNc9mFU098SH6hFME3WzTSNkjcFQUyQrWvJPJkOHY0adLQL840PdxOBb+wluHMAlMN6B13VQNiD8eX87dtbbE\/LF\/ACvQuiY\/947D2RXYGEwXhTOVO+XMA2\/PTs+NsKDGzATRLbL4velWYUBqSjo+\/6HRaSOTjtT0O\/6MGnipezcByx5RN7fIERIIMTLJdDwtfQPmjX0nAwyt0Im0xxPYbHckePJTHnSvxkrPCVC4kCo1lgcL0Tcx8KtyPXfT94j8gfbHoshm35lWAiksgbi6tGukreVt+whDLCkUdjqr2ccciT52QNXaiGPjEs7xm7TDiDS0IwmTxnSlv9GCGJBqXtOsX8GqL04hrGtIAjSKFAaMrL4tvHo="
 }
